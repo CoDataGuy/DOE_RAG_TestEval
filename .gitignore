@@ -1,0 +1,12 @@
+# ── Environmentals  ──────────────────────
+# includes license keys, limits 
+.env
+
+# ── md Game Instructions  ──────────────────────
+# insturctions into md to facilitate chunking
+ClueRules.md
+
+# ── Admin Files  ──────────────────────
+# 
+.claude/
+__pycache__/
